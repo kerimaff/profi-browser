@@ -1,0 +1,7 @@
+# Only publish project files. Explicitly allow new directories before adding them.
+/*
+!/.gitignore
+!/*.py
+!/README.md
+!/requirements.txt
+!/config.example.json

@@ -1,0 +1,100 @@
+{
+  "feed_url": "https://example.invalid/orders",
+  "approved_live": false,
+  "refresh_seconds": 15,
+  "feed_ready": "#orders",
+  "stop_selector": "#login, #captcha, #rate-limit",
+  "card": "[data-order-id]",
+  "card_id_attribute": "data-order-id",
+  "card_link": "a.order",
+  "detail_ready": "#details",
+  "detail_id": "#order-id",
+  "subject": ".subject",
+  "format": ".format",
+  "tariff": "#tariff",
+  "price": "#price",
+  "commission_text": "Комиссия",
+  "zero_price_text": "Отклик бесплатно",
+  "response_editor": "#response",
+  "response_button": "#respond",
+  "response_success": ".responded",
+  "incoming_message": ".client-message",
+  "chat_editor": "#message",
+  "chat_button": "#send",
+  "chat_success": ".sent-confirmation",
+  "slots": [
+    {
+      "id": "A1",
+      "start": "2026-11-16T19:00:00+03:00",
+      "label": "16 ноября, 19:00 МСК"
+    },
+    {
+      "id": "A2",
+      "start": "2026-11-17T18:30:00+03:00",
+      "label": "17 ноября, 18:30 МСК"
+    },
+    {
+      "id": "A3",
+      "start": "2026-11-17T19:00:00+03:00",
+      "label": "17 ноября, 19:00 МСК"
+    },
+    {
+      "id": "A4",
+      "start": "2026-11-19T16:00:00+03:00",
+      "label": "19 ноября, 16:00 МСК"
+    },
+    {
+      "id": "A5",
+      "start": "2026-11-19T17:00:00+03:00",
+      "label": "19 ноября, 17:00 МСК"
+    },
+    {
+      "id": "A6",
+      "start": "2026-11-21T15:30:00+03:00",
+      "label": "21 ноября, 15:30 МСК"
+    },
+    {
+      "id": "A7",
+      "start": "2026-11-21T16:00:00+03:00",
+      "label": "21 ноября, 16:00 МСК"
+    },
+    {
+      "id": "A9",
+      "start": "2026-11-21T18:00:00+03:00",
+      "label": "21 ноября, 18:00 МСК"
+    },
+    {
+      "id": "A10",
+      "start": "2026-11-22T10:00:00+03:00",
+      "label": "22 ноября, 10:00 МСК"
+    },
+    {
+      "id": "A11",
+      "start": "2026-11-22T11:00:00+03:00",
+      "label": "22 ноября, 11:00 МСК"
+    },
+    {
+      "id": "A12",
+      "start": "2026-11-22T12:00:00+03:00",
+      "label": "22 ноября, 12:00 МСК"
+    },
+    {
+      "id": "A13",
+      "start": "2026-11-22T13:00:00+03:00",
+      "label": "22 ноября, 13:00 МСК"
+    },
+    {
+      "id": "A14",
+      "start": "2026-11-22T14:00:00+03:00",
+      "label": "22 ноября, 14:00 МСК"
+    },
+    {
+      "id": "A16",
+      "start": "2026-11-22T17:00:00+03:00",
+      "label": "22 ноября, 17:00 МСК"
+    }
+  ],
+  "sender_name": "",
+  "trial_price": "",
+  "ollama_model": "qwen2.5:7b"
+}
